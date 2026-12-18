@@ -19,6 +19,7 @@ pip install python-flint sympy mpmath numpy scipy
 | `certify.py N1 N2` | Theorem 9 | exact certification of a real, simple, self-interlacing spectrum (see below) |
 | `blocks_check.py` | Proposition 11, Theorem 12 | block formulas against D_n (n ≤ 40); all minors ≥ 0 (n ≤ 15); Neville elimination (n ≤ 151) |
 | `identity_check.py` | Theorem 12, Step 3 | sympy simplification, plus independent exact evaluation at 3000 random rational points and at all integer points n ≤ 400 |
+| `appendix_b_check.py N` | Theorem 12, Appendix B | every formula of the complete proof (B1–B6) checked line by line in exact arithmetic, even and odd n ≤ N |
 | `w1_check.py` | Theorem 15 | the min-kernel formula for TM; no negative minor of A = TGT⁻¹ (n ≤ 14); W1 weights positive |
 | `tyaglov_minor.py` | Related work | the 3 × 3 minor of J·D_n (rows 1–3, columns 3–5) equals −1 for all n ≥ 5 (symbolic) |
 | `w2_check.py n ...` | Conjecture B | W2 in 110-digit arithmetic |
@@ -36,7 +37,7 @@ pip install python-flint sympy mpmath numpy scipy
 
 Steps 3–5 use only exact rational arithmetic. A control example (`zigzag` in `certify.py`, antidiagonals filled in alternating directions) has complex eigenvalues and correctly fails step 3.
 
-Expected output of `python3 certify.py 2 300`: `n = 2..300: all certified` (about 11 minutes).
+Expected output of `python3 certify.py 2 300`: `n = 2..300: all certified` (about 15–20 minutes; the full `run_all.sh` takes about 25 minutes on a 2-core machine).
 
 ## Status of the claims
 
