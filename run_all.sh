@@ -10,5 +10,6 @@ python3 w1_check.py
 python3 tyaglov_minor.py
 python3 w2_check.py 8 12 16 24 32 48 64 80
 python3 continuum.py
+python3 kernel_det_check.py
 python3 conjE_check.py 300
 python3 certify.py 2 300

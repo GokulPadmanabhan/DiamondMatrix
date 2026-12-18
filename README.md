@@ -22,6 +22,7 @@ pip install python-flint sympy mpmath numpy scipy
 | `appendix_b_check.py N` | Theorem 12, Appendix B | every formula of the complete proof (B1–B6) checked line by line in exact arithmetic, even and odd n ≤ N |
 | `w1_check.py` | Theorem 15 | the min-kernel formula for TM; no negative minor of A = TGT⁻¹ (n ≤ 14); W1 weights positive |
 | `tyaglov_minor.py` | Related work | the 3 × 3 minor of J·D_n (rows 1–3, columns 3–5) equals −1 for all n ≥ 5 (symbolic) |
+| `kernel_det_check.py` | Theorem 8(b) | the 3 × 3 determinant vanishes at each of the first six eigenvalues of K_g, positive and negative |
 | `w2_check.py n ...` | Conjecture B | W2 in 110-digit arithmetic |
 | `continuum.py` | Theorem 8, Conjecture C | eigenvalues of K_g; decay constant; ρ(D_n)/n³ up to n = 10⁵ by FFT power iteration |
 | `conjE_check.py T` | Conjecture E | H1 and H2 for T random decreasing sequences |
