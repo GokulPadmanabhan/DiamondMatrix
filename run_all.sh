@@ -1,5 +1,5 @@
 #!/bin/sh
-# Runs every check with the ranges reported in the paper (total time: about 25 minutes on 2 cores).
+# Runs every check with the ranges reported in the paper (total time: about 1 hour on 2 cores).
 set -e
 python3 diamond.py
 python3 det_check.py 100
@@ -13,3 +13,4 @@ python3 continuum.py
 python3 kernel_det_check.py
 python3 conjE_check.py 300
 python3 certify.py 2 300
+python3 certificate_check.py 2 300
