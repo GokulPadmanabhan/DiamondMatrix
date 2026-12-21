@@ -57,12 +57,12 @@ def neville_ok(A):
 
 if __name__ == "__main__":
     # formulas: the matrix computation equals the formula up to one positive constant per block
-    for n in range(4, 41):
+    for n in range(4, 62):
         M1, N1 = blocks_from_matrix(n); M2, N2 = blocks_formula(n)
         for X, Y in ((M1, M2), (N1, N2)):
             c = X[0][0] / Y[0][0]
             assert c > 0 and all(X[i][j] == c * Y[i][j] for i in range(len(X)) for j in range(len(X[0]))), n
-    print("Proposition 11: formulas agree with D_n for n = 4..40 (up to a positive constant)")
+    print("Proposition 11: formulas agree with D_n for n = 4..61 (up to a positive constant)")
     for n in range(4, 16):
         M, Nt = blocks_formula(n)
         assert all_minors_nonneg(M) and all_minors_nonneg(Nt), n

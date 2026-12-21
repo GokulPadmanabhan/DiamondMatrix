@@ -1,6 +1,7 @@
 """Theorems 2 and 4: det D_n and det(S + tK), exact arithmetic (FLINT).
 Since K has rank 2, det(S + tK) is a polynomial of degree at most 2 in t,
-so agreement at t = 0, 1, 2 proves Theorem 4 for that n."""
+so agreement at t = 0, 1, 2 proves Theorem 4 for that n.
+Usage: python det_check.py N [extra n ...]"""
 import sys
 from fractions import Fraction as Fr
 from flint import fmpq_mat, fmpq
@@ -18,7 +19,8 @@ def predicted(n, t):
 
 if __name__ == "__main__":
     N = int(sys.argv[1]) if len(sys.argv) > 1 else 100
-    for n in range(2, N + 1):
+    extra = [int(x) for x in sys.argv[2:]]
+    for n in list(range(2, N + 1)) + extra:
         for t in (0, 1, 2):
             assert det_D_t(n, t) == predicted(n, t), (n, t)
-    print(f"Theorem 2 (t = 1) and Theorem 4 (all t) hold for n = 2..{N}")
+    print(f"Theorem 2 (t = 1) and Theorem 4 (all t) hold for n = 2..{N}" + (f" and n = {extra}" if extra else ""))
