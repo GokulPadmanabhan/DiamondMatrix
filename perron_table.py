@@ -1,4 +1,4 @@
-"""Section 3: Theorem 5 (the ceiling 1/sqrt(3)), the comparison table, the best 3 x 3 table, the shell
+"""Section 4: Theorem 5 (the ceiling 1/sqrt(3)), the comparison table, the best 3 x 3 table, the shell
 arrangement versus the diamond, and Proposition 7 (exchange rule)."""
 import itertools, math
 import numpy as np, scipy.linalg as sl

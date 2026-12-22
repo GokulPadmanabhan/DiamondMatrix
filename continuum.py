@@ -1,4 +1,4 @@
-"""Section 4: eigenvalues of K_g (Nystrom discretisation, midpoint rule), the decay constant
+"""Section 5: eigenvalues of K_g (Nystrom discretisation, midpoint rule), the decay constant
 4 pi^3 k^3 |lambda_k|, and rho(D_n)/n^3 for very large n by FFT-based power iteration."""
 import time
 import numpy as np

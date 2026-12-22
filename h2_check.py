@@ -1,4 +1,4 @@
-"""Hypothesis H2 (Section 5), checked exactly with certified root enclosures.
+"""Hypothesis H2 (Section 6), checked exactly with certified root enclosures.
 H2: every eigenvalue s of S0 appears in eps^T (S0 - z)^{-1} eps with a positive weight beta.
 Method. Since J D' J = -D', the square E = (2D')^2 maps J-symmetric vectors to J-symmetric vectors, and on that
 subspace it is 4 S0. In the integer basis b_k = e_k + e_{n+1-k} (k <= m), plus the centre e_c for odd n, E has an

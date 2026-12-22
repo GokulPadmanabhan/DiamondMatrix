@@ -1,4 +1,4 @@
-"""Section 6, 'How much room is there': in the family D(t) = S + tK (Theorem 4),
+"""Section 7, 'How much room is there': in the family D(t) = S + tK (Theorem 4),
 (1) the first t at which two eigenvalues meet (and become complex), t_c(n), for n = 10, 20, 40, ..., 320,
     and the limit of t_c/n by repeated Richardson extrapolation;
 (2) the alternating sign pattern up to t = n + 1: for even n it holds just below n + 1 (where an eigenvalue
